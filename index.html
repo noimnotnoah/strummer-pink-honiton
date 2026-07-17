@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Strummer Pink, Honiton</title>
+<meta name="description" content="Strummer Pink, 157 High Street, Honiton. Fabric, wallpaper, furniture, bespoke interior design, and curtains and blinds hand made in a Devon workroom.">
+<style>
+  :root{
+    --charcoal:#2b2825; --charcoal-deep:#1c1a17;
+    --cream:#f2ece2; --cream-dim:#c7bcaa;
+    --rose:#c98a92; --taupe:#a89a86;
+    --rule:rgba(242,236,226,0.16); --card:#38342f;
+    --shadow:0 20px 46px -24px rgba(0,0,0,0.55);
+    --display:"Georgia","Times New Roman",serif;
+    --sans:"Segoe UI",Helvetica,Arial,sans-serif;
+    --mono:"Courier New",Courier,monospace;
+  }
+  :root[data-theme="light"]{
+    --charcoal:#f5f1e9; --charcoal-deep:#faf7f2;
+    --cream:#2b2825; --cream-dim:#57504a;
+    --rose:#a15964; --taupe:#6e6252;
+    --rule:rgba(43,40,37,0.14); --card:#ffffff;
+    --shadow:0 20px 46px -28px rgba(43,40,37,0.25);
+  }
+  @media (prefers-color-scheme: light){
+    :root:not([data-theme="dark"]){
+      --charcoal:#f5f1e9; --charcoal-deep:#faf7f2;
+      --cream:#2b2825; --cream-dim:#57504a;
+      --rose:#a15964; --taupe:#6e6252;
+      --rule:rgba(43,40,37,0.14); --card:#ffffff;
+      --shadow:0 20px 46px -28px rgba(43,40,37,0.25);
+    }
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} *{animation-duration:.01ms !important; transition-duration:.01ms !important;} }
+  body{ margin:0; background:var(--charcoal); color:var(--cream); font-family:var(--sans); font-size:17px; line-height:1.65; }
+  a{ color:inherit; } img{ max-width:100%; display:block; }
+  .wrap{ max-width:960px; margin:0 auto; padding:0 32px; }
+
+  header{ position:sticky; top:0; z-index:40; background:var(--charcoal); border-bottom:1px solid var(--rule); }
+  .nav-row{ display:flex; align-items:center; justify-content:space-between; padding:22px 32px; max-width:960px; margin:0 auto; }
+  .brand{ text-decoration:none; display:flex; flex-direction:column; gap:2px; }
+  .brand-name{ font-family:var(--display); font-style:italic; font-size:22px; letter-spacing:.02em; color:var(--rose); }
+  .brand-tag{ font-family:var(--mono); font-size:10px; letter-spacing:.16em; text-transform:uppercase; color:var(--taupe); }
+  nav.links{ display:flex; gap:26px; font-size:12px; letter-spacing:.1em; text-transform:uppercase; }
+  nav.links a{ text-decoration:none; color:var(--cream-dim); }
+  nav.links a:hover{ color:var(--rose); }
+
+  .hero{ padding:96px 32px 76px; text-align:center; }
+  .swatch-row{ display:flex; gap:6px; justify-content:center; margin-bottom:30px; }
+  .swatch{ width:28px; height:28px; border:1px solid var(--rule); }
+  .hero h1{ font-family:var(--display); font-style:italic; font-weight:400; font-size:clamp(30px,5vw,48px); line-height:1.2; margin:0 0 22px; text-wrap:balance; }
+  .hero p.lede{ font-size:18px; color:var(--cream-dim); max-width:520px; margin:0 auto 36px; }
+  .btn{ display:inline-block; font-family:var(--sans); font-size:13px; letter-spacing:.08em; text-transform:uppercase; text-decoration:none; padding:15px 30px; border:1px solid var(--rose); }
+  .btn-solid{ background:var(--rose); border-color:var(--rose); color:var(--charcoal-deep); }
+  .btn-solid:hover{ background:transparent; color:var(--rose); }
+
+  section{ padding:80px 0; }
+  .section-alt{ background:var(--charcoal-deep); }
+  .rule-top{ border-top:1px solid var(--rule); }
+  .kicker{ font-family:var(--mono); font-size:11px; letter-spacing:.22em; text-transform:uppercase; color:var(--taupe); margin-bottom:14px; }
+  h2.title{ font-family:var(--display); font-style:italic; font-weight:400; font-size:clamp(26px,3.4vw,36px); margin:0 0 20px; text-wrap:balance; }
+  .lead-text{ font-size:17px; color:var(--cream-dim); max-width:600px; }
+
+  .service-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--rule); border:1px solid var(--rule); margin-top:44px; }
+  .service-card{ background:var(--charcoal-deep); padding:28px 24px; min-height:130px; display:flex; align-items:center; justify-content:center; text-align:center; transition:background .3s ease; }
+  .service-card:hover{ background:var(--card); }
+  .service-card h4{ font-family:var(--display); font-style:italic; font-size:18px; margin:0; }
+  @media (max-width:780px){ .service-grid{ grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:520px){ .service-grid{ grid-template-columns:1fr; } }
+
+  .visit-panel{ margin-top:12px; }
+  .info-line{ display:flex; gap:14px; margin:16px 0; font-size:15.5px; }
+  .info-line .k{ font-family:var(--mono); font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--rose); min-width:78px; padding-top:2px; }
+  .info-line .v a{ text-decoration:none; border-bottom:1px solid var(--rule); }
+  .info-line .v a:hover{ border-color:var(--rose); color:var(--rose); }
+
+  .contact-band{ text-align:center; padding:90px 32px; border-top:1px solid var(--rule); background:var(--charcoal-deep); }
+  .contact-band h2{ font-family:var(--display); font-style:italic; font-weight:400; font-size:clamp(26px,3.6vw,38px); margin:0 0 16px; }
+  .contact-band p{ color:var(--cream-dim); max-width:460px; margin:0 auto 32px; }
+  .contact-methods{ display:flex; gap:26px; justify-content:center; flex-wrap:wrap; }
+  .contact-methods a{ text-decoration:none; font-family:var(--mono); font-size:13px; border-bottom:1px solid var(--rose); padding-bottom:4px; }
+  .contact-methods a:hover{ color:var(--rose); }
+
+  footer{ padding:36px 32px; text-align:center; font-family:var(--mono); font-size:10.5px; letter-spacing:.06em; color:var(--cream-dim); background:var(--charcoal); }
+  .reveal{ opacity:0; transform:translateY(16px); transition:opacity .7s ease, transform .7s ease; }
+  .reveal.in{ opacity:1; transform:translateY(0); }
+  @media (max-width:640px){ nav.links{ display:none; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-row">
+    <a href="#top" class="brand">
+      <span class="brand-name">Strummer Pink</span>
+      <span class="brand-tag">Interiors, Honiton</span>
+    </a>
+    <nav class="links"><a href="#services">Services</a><a href="#visit">Visit</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="swatch-row">
+      <div class="swatch" style="background:var(--rose)"></div>
+      <div class="swatch" style="background:var(--taupe)"></div>
+      <div class="swatch" style="background:var(--cream-dim)"></div>
+      <div class="swatch" style="background:var(--card)"></div>
+    </div>
+    <h1>Fabric, Furniture &amp;<br>Bespoke Interior Design</h1>
+    <p class="lede">Nestled away on Honiton High Street, we bring together fabric, wallpaper, furniture and original artwork, with curtains and blinds hand made in our Devon workroom.</p>
+    <a href="#services" class="btn btn-solid">See What We Offer</a>
+  </section>
+
+  <section id="services" class="section-alt rule-top reveal">
+    <div class="wrap">
+      <div class="kicker">In the Shop</div>
+      <h2 class="title">What We Bring Together</h2>
+      <p class="lead-text">Call or visit to see our latest stock, it changes often.</p>
+      <div class="service-grid">
+        <div class="service-card"><h4>Fabric &amp; Wallpaper</h4></div>
+        <div class="service-card"><h4>Furniture</h4></div>
+        <div class="service-card"><h4>Interior Design</h4></div>
+        <div class="service-card"><h4>Curtains &amp; Blinds</h4></div>
+        <div class="service-card"><h4>Original Artwork</h4></div>
+        <div class="service-card"><h4>Mirrors &amp; Lighting</h4></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="reveal">
+    <div class="wrap">
+      <div class="kicker">Visit</div>
+      <h2 class="title">Find Us on the High Street</h2>
+      <div class="visit-panel">
+        <div class="info-line"><span class="k">Address</span><span class="v">157 High Street, Honiton, EX14 1LJ</span></div>
+        <div class="info-line"><span class="k">Hours</span><span class="v">Tuesday to Saturday, 10am to 5pm</span></div>
+        <div class="info-line"><span class="k">Phone</span><span class="v"><a href="tel:+441404758030">01404 758030</a></span></div>
+        <div class="info-line"><span class="k">Email</span><span class="v"><a href="mailto:strummerpink09@yahoo.com">strummerpink09@yahoo.com</a></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-band reveal">
+    <h2>Come In &amp; Browse</h2>
+    <p>For a fabric, a swatch, or a design project, we would like to hear from you.</p>
+    <div class="contact-methods">
+      <a href="mailto:strummerpink09@yahoo.com">strummerpink09@yahoo.com</a>
+      <a href="tel:+441404758030">01404 758030</a>
+    </div>
+  </section>
+</main>
+
+<footer>Strummer Pink, 157 High Street, Honiton, Devon EX14 1LJ</footer>
+
+<script>
+  var mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if(!mq.matches && 'IntersectionObserver' in window){
+    var els = document.querySelectorAll('.reveal');
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    els.forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+</script>
+</body>
+</html>
